@@ -1,0 +1,10 @@
+article {
+    display: flex;
+    align-items: center;
+    color: #fff;
+    font-size: .8rem;
+}
+
+article header{
+    display: flex;
+}
